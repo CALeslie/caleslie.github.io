@@ -1,13 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Camilla Leslie - Software Engineer</title>
+    <title>Camilla Leslie - Software Engineer and Game Developer</title>
     <link>http://localhost:1313/</link>
-    <description>Recent content on Camilla Leslie - Software Engineer</description>
+    <description>Recent content on Camilla Leslie - Software Engineer and Game Developer</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 25 Apr 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 00:00:00 +0800</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>To-do Tracker</title>
+      <link>http://localhost:1313/projects/todo-webapp/</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+      <guid>http://localhost:1313/projects/todo-webapp/</guid>
+      <description>Full-stack to-do app with a FastAPI backend and React frontend, deployed on Cloudflare Workers. Click &amp;lsquo;Read more&amp;rsquo; to learn about how it works!</description>
+    </item>
     <item>
       <title>666 Malevolence Lane</title>
       <link>http://localhost:1313/projects/666-malevolence-lane/</link>
@@ -16,11 +23,32 @@
       <description>An action-packed minigame focused local multiplayer experience for you and your friends! Click &amp;lsquo;Read more&amp;rsquo; to learn about my involvement!</description>
     </item>
     <item>
+      <title>Custom Compiler Project</title>
+      <link>http://localhost:1313/projects/compiler-project/</link>
+      <pubDate>Wed, 22 Apr 2026 00:00:00 +0800</pubDate>
+      <guid>http://localhost:1313/projects/compiler-project/</guid>
+      <description>Compiler for a small statically typed language that produces native x86-64 Windows executables. Click &amp;lsquo;Read more&amp;rsquo; to learn about how it works!</description>
+    </item>
+    <item>
+      <title>Genetic Algorithms</title>
+      <link>http://localhost:1313/projects/genetic-algorithms/</link>
+      <pubDate>Wed, 25 Mar 2026 00:00:00 +0800</pubDate>
+      <guid>http://localhost:1313/projects/genetic-algorithms/</guid>
+      <description>Genetic algorithm solvers for five optimization problems, with swappable operators and results checked against brute-force optima. Click &amp;lsquo;Read more&amp;rsquo; to learn about how they work!</description>
+    </item>
+    <item>
       <title>Pizza Wizard: 144X</title>
       <link>http://localhost:1313/projects/pizza-wizard-144x/</link>
       <pubDate>Fri, 25 Apr 2025 00:00:00 +0800</pubDate>
       <guid>http://localhost:1313/projects/pizza-wizard-144x/</guid>
       <description>Arcade style pizza delivery game, utilize spells and upgrades to try and achieve a highscore. Click &amp;lsquo;Read more&amp;rsquo; to learn about my involvement!</description>
+    </item>
+    <item>
+      <title>Deep Cover</title>
+      <link>http://localhost:1313/projects/deep-cover/</link>
+      <pubDate>Sun, 16 Oct 2022 00:00:00 +0800</pubDate>
+      <guid>http://localhost:1313/projects/deep-cover/</guid>
+      <description>Stealth based game with camo raster editing system, match your camo to your surroundings to avoid being caught! Click &amp;lsquo;Read more&amp;rsquo; to learn about my involvement!</description>
     </item>
     <item>
       <title>Image Gallery</title>
@@ -32,21 +60,14 @@
     <item>
       <title>Bone Rolla</title>
       <link>http://localhost:1313/projects/bone-rolla/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 02 Jun 2022 00:00:00 +0800</pubDate>
       <guid>http://localhost:1313/projects/bone-rolla/</guid>
       <description>Roguelike dice game with deckbuilding and RPG elements. Click &amp;lsquo;Read more&amp;rsquo; to learn about the development of the game!</description>
     </item>
     <item>
-      <title>Deep Cover</title>
-      <link>http://localhost:1313/projects/deep-cover/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/deep-cover/</guid>
-      <description>Stealth based game with camo raster editing system, match your camo to your surroundings to avoid being caught! Click &amp;lsquo;Read more&amp;rsquo; to learn about my involvement!</description>
-    </item>
-    <item>
       <title>RandomItemGen</title>
       <link>http://localhost:1313/projects/random-item-gen/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 10 Sep 2021 00:00:00 +0800</pubDate>
       <guid>http://localhost:1313/projects/random-item-gen/</guid>
       <description>Item generator prototype with various RPG mechanic implementations. Click &amp;lsquo;Read more&amp;rsquo; to learn about the features I developed for it!</description>
     </item>

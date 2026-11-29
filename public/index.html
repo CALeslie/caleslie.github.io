@@ -30,15 +30,15 @@
 
 
 <meta property="og:url" content="http://localhost:1313/">
-  <meta property="og:site_name" content="Camilla Leslie - Software Engineer">
-  <meta property="og:title" content="Camilla Leslie - Software Engineer">
+  <meta property="og:site_name" content="Camilla Leslie - Software Engineer and Game Developer">
+  <meta property="og:title" content="Camilla Leslie - Software Engineer and Game Developer">
   <meta property="og:description" content="Game Developer and Software Engineer">
   <meta property="og:locale" content="en_us">
   <meta property="og:type" content="website">
 
 
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Camilla Leslie - Software Engineer">
+  <meta name="twitter:title" content="Camilla Leslie - Software Engineer and Game Developer">
   <meta name="twitter:description" content="Game Developer and Software Engineer">
 
 
@@ -111,7 +111,9 @@
 
 <meta name="description" content=Game&#32;Developer&#32;and&#32;Software&#32;Engineer>
 <link rel="stylesheet" href="/css/index.css" media="all">
-<link rel="stylesheet" href="/css/projects.css" media="all">
+
+<link rel="stylesheet" href="/css/projects.css?v=1795994379" media="all">
+<script defer src="/js/card-zoom.js?v=1795994379"></script>
 
 
 <script defer src="/fontawesome-6/all-6.4.2.js"></script>
@@ -121,7 +123,7 @@
   
 
   <title>
-Camilla Leslie - Software Engineer
+Camilla Leslie - Software Engineer and Game Developer
 
   </title>
 </head>
@@ -309,7 +311,7 @@ Camilla Leslie - Software Engineer
         <div class="row">
             <div class="col-sm-12 col-md-12 col-lg-8 content animate" id="primary-font">
                 <span class="subtitle">
-                    Game Programmer
+                    Software Engineer and Game Developer
                 </span>
                 <h1>
                     Camilla Leslie
@@ -318,7 +320,7 @@ Camilla Leslie - Software Engineer
                     
                 </h2>
                 <p class="hero-content">
-                    Software engineer specializing in digital simulation and games.
+                    Software Engineer that&rsquo;s always tinkering and building, I especially love to build games and interactive software. Feel free to have a look around at the things I&rsquo;ve built!
                 </p>
                 <div class="row">
                     <div class="col-auto h-100">
@@ -381,405 +383,714 @@ Camilla Leslie - Software Engineer
     
 </section>
 
+
+
+
+
+
+
+
 <section id="projects" class="py-5">
     <div class="container">
         <h3 class="text-center">Overview</h3>
-        <div class="row justify-content-center px-3 px-md-5">
+
+        
+        <div class="d-flex justify-content-center mt-3">
+            <div class="btn-group project-toggle" role="group" aria-label="Project category">
+                
+                <button type="button"
+                        class="btn active"
+                        data-project-target="gamedev"
+                        data-project-hash="gamedev"
+                        aria-pressed="true">
+                    Game Development
+                </button>
+                
+                <button type="button"
+                        class="btn"
+                        data-project-target="software"
+                        data-project-hash="swe"
+                        aria-pressed="false">
+                    Software Engineering
+                </button>
+                
+            </div>
+        </div>
+        
+
+        
+        
+        <div class="row justify-content-center px-3 px-md-5"
+             data-project-category="gamedev">
             
             <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="666 Malevolence Lane - 2026">
-                    <div class="card-head">
-                        
-                        <a href="/projects/666-malevolence-lane">
-                        
-                        <img class="card-img-top" src="images/mallane2.jpg" alt="666 Malevolence Lane - 2026">
-                        
-                        </a>
-                        
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">Unreal Engine 5.6</span>
-                            
-                            <span class="badge badge-secondary">Blueprint</span>
-                            
-                            <span class="badge badge-secondary">Python</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">666 Malevolence Lane - 2026</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            An action-packed minigame focused local multiplayer experience for you and your friends!
-                        </div>
-                    </div>
-                    
-                    
-                    <div class="card-footer py-3">Responsibilities:
-                            <div class="pb-2 bg-transparent">
-                                
-                                <span class="badge badge-secondary">Technical Direction</span>
-                                
-                                <span class="badge badge-secondary">Gameplay Programming</span>
-                                
-                                <span class="badge badge-secondary">Build Automation</span>
-                                
-                                <span class="badge badge-secondary">Main Game Loop</span>
-                                
-                                <span class="badge badge-secondary">Player AI</span>
-                                
-                            </div>
-                        </div>
-                        
-                    
-                    <div class="card-footer py-3">
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://store.steampowered.com/app/4450260/666_Malevolence_Lane/" target="_blank">
-                                <i class="fab fa-steam"></i>
-                            </a>
-                        </span>
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://discord.gg/4UdRc5Supg" target="_blank">
-                                <i class="fab fa-discord"></i>
-                            </a>
-                        </span>
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="/projects/666-malevolence-lane" target="_blank">
-                                Read more on my involvement!
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
+    <div class="card my-3 h-100" title="Logizticaz Antarcticaz - Current">
+        <div class="card-head">
             
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Pizza Wizard: 144X - 2025">
-                    <div class="card-head">
-                        
-                        <a href="/projects/pizza-wizard-144x/">
-                        
-                        <img class="card-img-top" src="images/pizzawizard.png" alt="Pizza Wizard: 144X - 2025">
-                        
-                        </a>
-                        
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">Godot</span>
-                            
-                            <span class="badge badge-secondary">GDScript</span>
-                            
-                            <span class="badge badge-secondary">Blender</span>
-                            
-                            <span class="badge badge-secondary">Inkscape</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Pizza Wizard: 144X - 2025</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Arcade style pizza delivery game, utilize spells and upgrades to try and achieve a highscore. Made all models and art assets except title logo by hand.
-                        </div>
-                    </div>
-                    
-                    
-                    <div class="card-footer py-3">Responsibilities:
-                            <div class="pb-2 bg-transparent">
-                                
-                                <span class="badge badge-secondary">UI Design &amp; Implementation</span>
-                                
-                                <span class="badge badge-secondary">Modeling</span>
-                                
-                                <span class="badge badge-secondary">Texturing</span>
-                                
-                            </div>
-                        </div>
-                        
-                    
-                    <div class="card-footer py-3">
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://github.com/Anamethatworks/PizzaWizard" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </span>
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://cube-number-zero.itch.io/pizza-wizard-144x" target="_blank">
-                                <i class="fab fa-itch-io"></i>
-                            </a>
-                        </span>
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="/projects/pizza-wizard-144x/" target="_blank">
-                                Read more on my involvement!
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
+            <a href="https://bearlyastudio.com/logizticas-antarcticas/">
             
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Bone Rolla - 2022">
-                    <div class="card-head">
-                        
-                        <a href="/projects/bone-rolla/">
-                        
-                        <img class="card-img-top" src="images/bonerolla.png" alt="Bone Rolla - 2022">
-                        
-                        </a>
-                        
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">Unity</span>
-                            
-                            <span class="badge badge-secondary">C#</span>
-                            
-                            <span class="badge badge-secondary">Solo-developed</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Bone Rolla - 2022</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Roguelike dice game, curate and refine your dice collection as you delve as deep into the dungeon as you can!
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">Features I worked on:
-                            <div class="pb-2 bg-transparent">
-                                
-                                <span class="badge badge-secondary">Deckbuilding Mechanics</span>
-                                
-                                <span class="badge badge-secondary">Turn-based Combat</span>
-                                
-                                <span class="badge badge-secondary">Random Events </span>
-                                
-                            </div>
-                        </div>
-                        
-                    
-                    
-                    <div class="card-footer py-3">
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://thecammy.itch.io/bonerolla" target="_blank">
-                                <i class="fab fa-itch-io"></i>
-                            </a>
-                        </span>
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="/projects/bone-rolla/" target="_blank">
-                                Read more on the development!
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
+            <img class="card-img-top" src="images/logant.png" alt="Logizticaz Antarcticaz - Current">
             
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Deep Cover - 2022">
-                    <div class="card-head">
-                        
-                        <a href="/projects/deep-cover/">
-                        
-                        <img class="card-img-top" src="images/deepcover.png" alt="Deep Cover - 2022">
-                        
-                        </a>
-                        
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">Unity</span>
-                            
-                            <span class="badge badge-secondary">C#</span>
-                            
-                            <span class="badge badge-secondary">Solo-programmed</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Deep Cover - 2022</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Shawnee University Fall Game Jam entry about making your own camouflage to increase your odds of going undetected. Two person team, won most interesting mechanic and 2nd overall in game jam!
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">Features I worked on:
-                            <div class="pb-2 bg-transparent">
-                                
-                                <span class="badge badge-secondary">Raster Drawing System</span>
-                                
-                                <span class="badge badge-secondary">Image Comparison</span>
-                                
-                                <span class="badge badge-secondary">Stealth Detection &amp; Enemy AI</span>
-                                
-                            </div>
-                        </div>
-                        
-                    
-                    
-                    <div class="card-footer py-3">
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://thecammy.itch.io/deep-cover" target="_blank">
-                                <i class="fab fa-itch-io"></i>
-                            </a>
-                        </span>
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="/projects/deep-cover/" target="_blank">
-                                Read more on the development!
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="RandomItemGen - 2021">
-                    <div class="card-head">
-                        
-                        <a href="/projects/random-item-gen/">
-                        
-                        <img class="card-img-top" src="images/randomitemgen.png" alt="RandomItemGen - 2021">
-                        
-                        </a>
-                        
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">Unity</span>
-                            
-                            <span class="badge badge-secondary">C#</span>
-                            
-                            <span class="badge badge-secondary">Solo-developed</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">RandomItemGen - 2021</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Small personal prototype that recreates the item structure from ARPG&#39;s such as Path of Exile, along with other RPG elements like talent trees and applying item attributes to player stats.
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">Features I worked on:
-                            <div class="pb-2 bg-transparent">
-                                
-                                <span class="badge badge-secondary">Random Item Generation</span>
-                                
-                                <span class="badge badge-secondary">Item Attribute System</span>
-                                
-                                <span class="badge badge-secondary">Inventory &amp; Equipment System</span>
-                                
-                            </div>
-                        </div>
-                        
-                    
-                    
-                    <div class="card-footer py-3">
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://thecammy.itch.io/randomitemgen" target="_blank">
-                                <i class="fab fa-itch-io"></i>
-                            </a>
-                        </span>
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="/projects/random-item-gen/" target="_blank">
-                                Read more on the development!
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Duality - 2018">
-                    <div class="card-head">
-                        
-                        <img class="card-img-top" src="images/duality.png" alt="Duality - 2018">
-                        
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">Unity</span>
-                            
-                            <span class="badge badge-secondary">C#</span>
-                            
-                            <span class="badge badge-secondary">Solo-developed</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Duality - 2018</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            Entry into the Itch.io Weekly Game Jam #76. Puzzle game about solving which things you need to sort out before you die, then utilize your ghost to do what your body couldn&#39;t do!
-                        </div>
-                    </div>
-                    
-                    <div class="card-footer py-3">Features I worked on:
-                            <div class="pb-2 bg-transparent">
-                                
-                                <span class="badge badge-secondary">Key &amp; Switch Puzzle Mechanics</span>
-                                
-                                <span class="badge badge-secondary">Simple Enemy AI</span>
-                                
-                                <span class="badge badge-secondary">Player Death - Ghost Mechanics</span>
-                                
-                            </div>
-                        </div>
-                        
-                    
-                    
-                    <div class="card-footer py-3">
-                        
-                        <span class="m-1 mx-2">
-                            <a href="https://thecammy.itch.io/duality" target="_blank">
-                                <i class="fab fa-itch-io"></i>
-                            </a>
-                        </span>
-                        
-                        
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="https://thecammy.itch.io/duality" target="_blank">
-                                Play it on Itch!
-                            </a>
-                        </span>
-                        
-                    </div>
-                    
-                </div>
-            </div>
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
+            </a>
             
         </div>
+        <div class="card-body bg-transparent p-3">
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Godot 4.7</span>
+                
+                <span class="badge badge-secondary">GDScript</span>
+                
+            </div>
+            <h5 class="card-title bg-transparent mt-1">Logizticaz Antarcticaz - Current</h5>
+            <div class="card-text bg-transparent secondary-font">
+                Explore a vast and unforgiving landscape as a newcomer, steering clear of winter weather and moving goods via hovercraft across the Antarctican continent.
+            </div>
+        </div>
+        
+        
+        <div class="card-footer py-3">Responsibilities:
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Technical Direction</span>
+                
+                <span class="badge badge-secondary">Gameplay Systems Architecture</span>
+                
+                <span class="badge badge-secondary">Driving Physics</span>
+                
+            </div>
+        </div>
+        
+        
+        <div class="card-footer py-3">
+            
+            
+            <span class="float-end">
+                <a class="btn btn-sm" href="https://bearlyastudio.com/logizticas-antarcticas/" target="_blank">
+                    Find out more about the game here!
+                </a>
+            </span>
+            
+        </div>
+        
+    </div>
+</div>
+
+            
+            <div class="col-lg-4 col-md-6 my-3">
+    <div class="card my-3 h-100" title="666 Malevolence Lane - 2026">
+        <div class="card-head">
+            
+            <a href="/projects/666-malevolence-lane">
+            
+            <img class="card-img-top" src="images/mallane2.jpg" alt="666 Malevolence Lane - 2026">
+            
+            </a>
+            
+        </div>
+        <div class="card-body bg-transparent p-3">
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Unreal Engine 5.6</span>
+                
+                <span class="badge badge-secondary">Blueprint</span>
+                
+                <span class="badge badge-secondary">Python</span>
+                
+            </div>
+            <h5 class="card-title bg-transparent mt-1">666 Malevolence Lane - 2026</h5>
+            <div class="card-text bg-transparent secondary-font">
+                An action-packed minigame focused local multiplayer experience for you and your friends!
+            </div>
+        </div>
+        
+        
+        <div class="card-footer py-3">Responsibilities:
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Technical Direction</span>
+                
+                <span class="badge badge-secondary">Gameplay Programming</span>
+                
+                <span class="badge badge-secondary">Build Automation</span>
+                
+                <span class="badge badge-secondary">Main Game Loop</span>
+                
+                <span class="badge badge-secondary">Player AI</span>
+                
+            </div>
+        </div>
+        
+        
+        <div class="card-footer py-3">
+            
+            <span class="m-1 mx-2">
+                <a href="https://store.steampowered.com/app/4450260/666_Malevolence_Lane/" target="_blank">
+                    <i class="fab fa-steam"></i>
+                </a>
+            </span>
+            
+            <span class="m-1 mx-2">
+                <a href="https://discord.gg/4UdRc5Supg" target="_blank">
+                    <i class="fab fa-discord"></i>
+                </a>
+            </span>
+            
+            
+            <span class="float-end">
+                <a class="btn btn-sm" href="/projects/666-malevolence-lane" target="_blank">
+                    Read more on my involvement!
+                </a>
+            </span>
+            
+        </div>
+        
+    </div>
+</div>
+
+            
+            <div class="col-lg-4 col-md-6 my-3">
+    <div class="card my-3 h-100" title="Pizza Wizard: 144X - 2025">
+        <div class="card-head">
+            
+            <a href="/projects/pizza-wizard-144x/">
+            
+            <img class="card-img-top" src="images/pizzawizard.png" alt="Pizza Wizard: 144X - 2025">
+            
+            </a>
+            
+        </div>
+        <div class="card-body bg-transparent p-3">
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Godot</span>
+                
+                <span class="badge badge-secondary">GDScript</span>
+                
+                <span class="badge badge-secondary">Blender</span>
+                
+                <span class="badge badge-secondary">Inkscape</span>
+                
+            </div>
+            <h5 class="card-title bg-transparent mt-1">Pizza Wizard: 144X - 2025</h5>
+            <div class="card-text bg-transparent secondary-font">
+                Arcade style pizza delivery game, utilize spells and upgrades to try and achieve a highscore. Made all models and art assets except title logo by hand.
+            </div>
+        </div>
+        
+        
+        <div class="card-footer py-3">Responsibilities:
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">UI Design &amp; Implementation</span>
+                
+                <span class="badge badge-secondary">Modeling</span>
+                
+                <span class="badge badge-secondary">Texturing</span>
+                
+            </div>
+        </div>
+        
+        
+        <div class="card-footer py-3">
+            
+            <span class="m-1 mx-2">
+                <a href="https://github.com/Anamethatworks/PizzaWizard" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+            </span>
+            
+            <span class="m-1 mx-2">
+                <a href="https://cube-number-zero.itch.io/pizza-wizard-144x" target="_blank">
+                    <i class="fab fa-itch-io"></i>
+                </a>
+            </span>
+            
+            
+            <span class="float-end">
+                <a class="btn btn-sm" href="/projects/pizza-wizard-144x/" target="_blank">
+                    Read more on my involvement!
+                </a>
+            </span>
+            
+        </div>
+        
+    </div>
+</div>
+
+            
+            <div class="col-lg-4 col-md-6 my-3">
+    <div class="card my-3 h-100" title="Bone Rolla - 2022">
+        <div class="card-head">
+            
+            <a href="/projects/bone-rolla/">
+            
+            <img class="card-img-top" src="images/bonerolla.png" alt="Bone Rolla - 2022">
+            
+            </a>
+            
+        </div>
+        <div class="card-body bg-transparent p-3">
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Unity</span>
+                
+                <span class="badge badge-secondary">C#</span>
+                
+                <span class="badge badge-secondary">Solo-developed</span>
+                
+            </div>
+            <h5 class="card-title bg-transparent mt-1">Bone Rolla - 2022</h5>
+            <div class="card-text bg-transparent secondary-font">
+                Roguelike dice game, curate and refine your dice collection as you delve as deep into the dungeon as you can!
+            </div>
+        </div>
+        
+        <div class="card-footer py-3">Features I worked on:
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Deckbuilding Mechanics</span>
+                
+                <span class="badge badge-secondary">Turn-based Combat</span>
+                
+                <span class="badge badge-secondary">Random Events </span>
+                
+            </div>
+        </div>
+        
+        
+        
+        <div class="card-footer py-3">
+            
+            <span class="m-1 mx-2">
+                <a href="https://thecammy.itch.io/bonerolla" target="_blank">
+                    <i class="fab fa-itch-io"></i>
+                </a>
+            </span>
+            
+            
+            <span class="float-end">
+                <a class="btn btn-sm" href="/projects/bone-rolla/" target="_blank">
+                    Read more on the development!
+                </a>
+            </span>
+            
+        </div>
+        
+    </div>
+</div>
+
+            
+            <div class="col-lg-4 col-md-6 my-3">
+    <div class="card my-3 h-100" title="Deep Cover - 2022">
+        <div class="card-head">
+            
+            <a href="/projects/deep-cover/">
+            
+            <img class="card-img-top" src="images/deepcover.png" alt="Deep Cover - 2022">
+            
+            </a>
+            
+        </div>
+        <div class="card-body bg-transparent p-3">
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Unity</span>
+                
+                <span class="badge badge-secondary">C#</span>
+                
+                <span class="badge badge-secondary">Solo-programmed</span>
+                
+            </div>
+            <h5 class="card-title bg-transparent mt-1">Deep Cover - 2022</h5>
+            <div class="card-text bg-transparent secondary-font">
+                Shawnee University Fall Game Jam entry about making your own camouflage to increase your odds of going undetected. Two person team, won most interesting mechanic and 2nd overall in game jam!
+            </div>
+        </div>
+        
+        <div class="card-footer py-3">Features I worked on:
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Raster Drawing System</span>
+                
+                <span class="badge badge-secondary">Image Comparison</span>
+                
+                <span class="badge badge-secondary">Stealth Detection &amp; Enemy AI</span>
+                
+            </div>
+        </div>
+        
+        
+        
+        <div class="card-footer py-3">
+            
+            <span class="m-1 mx-2">
+                <a href="https://thecammy.itch.io/deep-cover" target="_blank">
+                    <i class="fab fa-itch-io"></i>
+                </a>
+            </span>
+            
+            
+            <span class="float-end">
+                <a class="btn btn-sm" href="/projects/deep-cover/" target="_blank">
+                    Read more on the development!
+                </a>
+            </span>
+            
+        </div>
+        
+    </div>
+</div>
+
+            
+            <div class="col-lg-4 col-md-6 my-3">
+    <div class="card my-3 h-100" title="RandomItemGen - 2021">
+        <div class="card-head">
+            
+            <a href="/projects/random-item-gen/">
+            
+            <img class="card-img-top" src="images/randomitemgen.png" alt="RandomItemGen - 2021">
+            
+            </a>
+            
+        </div>
+        <div class="card-body bg-transparent p-3">
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Unity</span>
+                
+                <span class="badge badge-secondary">C#</span>
+                
+                <span class="badge badge-secondary">Solo-developed</span>
+                
+            </div>
+            <h5 class="card-title bg-transparent mt-1">RandomItemGen - 2021</h5>
+            <div class="card-text bg-transparent secondary-font">
+                Small personal prototype that recreates the item structure from ARPG&#39;s such as Path of Exile, along with other RPG elements like talent trees and applying item attributes to player stats.
+            </div>
+        </div>
+        
+        <div class="card-footer py-3">Features I worked on:
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Random Item Generation</span>
+                
+                <span class="badge badge-secondary">Item Attribute System</span>
+                
+                <span class="badge badge-secondary">Inventory &amp; Equipment System</span>
+                
+            </div>
+        </div>
+        
+        
+        
+        <div class="card-footer py-3">
+            
+            <span class="m-1 mx-2">
+                <a href="https://thecammy.itch.io/randomitemgen" target="_blank">
+                    <i class="fab fa-itch-io"></i>
+                </a>
+            </span>
+            
+            
+            <span class="float-end">
+                <a class="btn btn-sm" href="/projects/random-item-gen/" target="_blank">
+                    Read more on the development!
+                </a>
+            </span>
+            
+        </div>
+        
+    </div>
+</div>
+
+            
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+
+            
+        </div>
+        
+        
+        <div class="row justify-content-center px-3 px-md-5 d-none"
+             data-project-category="software">
+            
+            <div class="col-lg-4 col-md-6 my-3">
+    <div class="card my-3 h-100" title="To-do Tracker - 2026">
+        <div class="card-head">
+            
+            <a href="https://github.com/CALeslie/todo-webapp/">
+            
+            <img class="card-img-top" src="images/todo-webapp.png" alt="To-do Tracker - 2026">
+            
+            </a>
+            
+        </div>
+        <div class="card-body bg-transparent p-3">
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Python</span>
+                
+                <span class="badge badge-secondary">FastAPI</span>
+                
+                <span class="badge badge-secondary">React</span>
+                
+                <span class="badge badge-secondary">SQLite</span>
+                
+                <span class="badge badge-secondary">Cloudflare Workers</span>
+                
+            </div>
+            <h5 class="card-title bg-transparent mt-1">To-do Tracker - 2026</h5>
+            <div class="card-text bg-transparent secondary-font">
+                Full-stack task manager: a FastAPI REST backend and a React frontend, deployed on Cloudflare Workers with a D1 (SQLite) database. It has JWT authentication, per-user data isolation, rate-limited login, and Leaflet map pins with admin moderation.
+            </div>
+        </div>
+        
+        <div class="card-footer py-3">Features I worked on:
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">REST API Design</span>
+                
+                <span class="badge badge-secondary">JWT Authentication</span>
+                
+                <span class="badge badge-secondary">Rate Limiting</span>
+                
+                <span class="badge badge-secondary">Cloud Deployment</span>
+                
+            </div>
+        </div>
+        
+        
+        
+        <div class="card-footer py-3">
+            
+            <span class="m-1 mx-2">
+                <a href="https://github.com/CALeslie/todo-webapp/" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+            </span>
+            
+            
+            <span class="float-end">
+                <a class="btn btn-sm" href="/projects/todo-webapp/" target="_blank">
+                    Read more!
+                </a>
+            </span>
+            
+        </div>
+        
+    </div>
+</div>
+
+            
+            <div class="col-lg-4 col-md-6 my-3">
+    <div class="card my-3 h-100" title="Custom Compiler Project - 2026">
+        <div class="card-head">
+            
+            <a href="https://github.com/CALeslie/compiler-project/">
+            
+            <img class="card-img-top" src="images/compiler-design.png" alt="Custom Compiler Project - 2026">
+            
+            </a>
+            
+        </div>
+        <div class="card-body bg-transparent p-3">
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">C#</span>
+                
+                <span class="badge badge-secondary">.NET</span>
+                
+                <span class="badge badge-secondary">x86-64 Assembly</span>
+                
+                <span class="badge badge-secondary">LLVM</span>
+                
+                <span class="badge badge-secondary">Python</span>
+                
+            </div>
+            <h5 class="card-title bg-transparent mt-1">Custom Compiler Project - 2026</h5>
+            <div class="card-text bg-transparent secondary-font">
+                Compiler for a custom statically typed language that generates native x86-64 Windows executables. It does type checking and control-flow analysis, and passes a custom suite of 205 tests.
+            </div>
+        </div>
+        
+        <div class="card-footer py-3">Features I worked on:
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Lexer &amp; Parser</span>
+                
+                <span class="badge badge-secondary">Type Checking</span>
+                
+                <span class="badge badge-secondary">Control-Flow Analysis</span>
+                
+                <span class="badge badge-secondary">Code Generation</span>
+                
+            </div>
+        </div>
+        
+        
+        
+        <div class="card-footer py-3">
+            
+            <span class="m-1 mx-2">
+                <a href="https://github.com/CALeslie/compiler-project/" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+            </span>
+            
+            
+            <span class="float-end">
+                <a class="btn btn-sm" href="/projects/compiler-project/" target="_blank">
+                    Read more!
+                </a>
+            </span>
+            
+        </div>
+        
+    </div>
+</div>
+
+            
+            <div class="col-lg-4 col-md-6 my-3">
+    <div class="card my-3 h-100" title="Genetic Algorithms - 2026">
+        <div class="card-head">
+            
+            <a href="https://github.com/CALeslie/genetic-algorithms/">
+            
+            <img class="card-img-top" src="images/genetic-algorithms.png" alt="Genetic Algorithms - 2026">
+            
+            </a>
+            
+        </div>
+        <div class="card-body bg-transparent p-3">
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Python</span>
+                
+            </div>
+            <h5 class="card-title bg-transparent mt-1">Genetic Algorithms - 2026</h5>
+            <div class="card-text bg-transparent secondary-font">
+                Genetic algorithm solvers for five optimization problems, including N-Queens, Mastermind and constrained resource assignment. They have swappable crossover, mutation and selection operators, and the results are checked against brute-force optima.
+            </div>
+        </div>
+        
+        <div class="card-footer py-3">Features I worked on:
+            <div class="pb-2 bg-transparent">
+                
+                <span class="badge badge-secondary">Crossover Operators</span>
+                
+                <span class="badge badge-secondary">Mutation Strategies</span>
+                
+                <span class="badge badge-secondary">Fitness Functions</span>
+                
+            </div>
+        </div>
+        
+        
+        
+        <div class="card-footer py-3">
+            
+            <span class="m-1 mx-2">
+                <a href="https://github.com/CALeslie/genetic-algorithms/" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+            </span>
+            
+            
+            <span class="float-end">
+                <a class="btn btn-sm" href="/projects/genetic-algorithms/" target="_blank">
+                    Read more!
+                </a>
+            </span>
+            
+        </div>
+        
+    </div>
+</div>
+
+            
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+
+            
+        </div>
+        
     </div>
 </section>
+
+
+<script>
+    (function () {
+        var section = document.getElementById("projects");
+        if (!section) return;
+        var buttons = section.querySelectorAll("[data-project-target]");
+        var groups = section.querySelectorAll("[data-project-category]");
+        function activate(btn) {
+            var target = btn.getAttribute("data-project-target");
+            buttons.forEach(function (b) {
+                var on = b === btn;
+                b.classList.toggle("active", on);
+                b.setAttribute("aria-pressed", on ? "true" : "false");
+            });
+            groups.forEach(function (g) {
+                g.classList.toggle("d-none", g.getAttribute("data-project-category") !== target);
+            });
+        }
+
+        
+        function activateFromHash() {
+            var hash = decodeURIComponent(window.location.hash.slice(1)).toLowerCase();
+            if (!hash) return;
+            buttons.forEach(function (b) {
+                if (b.getAttribute("data-project-hash").toLowerCase() === hash) activate(b);
+            });
+        }
+
+        buttons.forEach(function (btn) {
+            btn.addEventListener("click", function () { activate(btn); });
+        });
+        activateFromHash();
+        window.addEventListener("hashchange", activateFromHash);
+    })();
+</script>
+
+
 
 <section id="experience" class="py-5">
     <div class="container">
@@ -1035,7 +1346,7 @@ Camilla Leslie - Software Engineer
         <div class="col-md-4 text-center">
             
                 <div class="pb-2">
-                    <a href="http://localhost:1313/" title="Camilla Leslie - Software Engineer">
+                    <a href="http://localhost:1313/" title="Camilla Leslie - Software Engineer and Game Developer">
                         <img alt="Footer logo" src="/images/Uccello2.svg"
                             height="40px" width="40px">
                     </a>

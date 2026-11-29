@@ -51,13 +51,21 @@
     border-bottom-right-radius: 1rem;
 }
 
-#projects .card:hover .card-img-top {
-    transform: scale(1.2);
-    transition: all 0.3s ease-out;
+#projects {
+    --card-zoom: 1.5;
 }
 
 #projects .card-img-top {
-    transition: transform 0.3s;
+    transition: transform 0.3s ease-out;
+}
+
+/* Zoom only when the image itself is hovered, on devices with a real mouse.
+   transform-origin follows the cursor and is reset after the zoom-out
+   (static/js/card-zoom.js). */
+@media (hover: hover) and (pointer: fine) {
+    #projects .card-img-top:hover {
+        transform: scale(var(--card-zoom));
+    }
 }
 
 #projects .float-end .btn {
@@ -75,4 +83,39 @@
     box-shadow: none !important;
     background-color: rgb(25, 120, 230);
     color: rgb(240, 240, 240) !important;
+}
+/* project category toggle */
+
+#projects .project-toggle {
+    animation: fade-up-delayed 2s ease-out;
+}
+
+#projects .project-toggle .btn {
+    color: var(--text-color) !important;
+    background-color: var(--secondary-color);
+    border: 1px solid var(--primary-color) !important;
+    font-family: "Alata", sans-serif;
+    padding: .4rem 1.2rem;
+    box-shadow: none !important;
+}
+
+#projects .project-toggle .btn:first-child {
+    border-radius: .75rem 0 0 .75rem;
+}
+
+#projects .project-toggle .btn:last-child {
+    border-radius: 0 .75rem .75rem 0;
+}
+
+#projects .project-toggle .btn:hover {
+    background-color: var(--background-color);
+}
+
+#projects .project-toggle .btn.active {
+    background-color: var(--primary-color);
+    color: var(--secondary-color) !important;
+}
+
+#projects .project-empty {
+    color: var(--text-color);
 }

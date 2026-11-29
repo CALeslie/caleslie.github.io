@@ -1,72 +1,51 @@
 {{ if .Site.Params.projects.enable | default false }}
+{{ $projects := .Site.Params.projects }}
+{{/*
+    Categories: each is a key under params.projects (gamedev, software) with
+    a label and its own items list. A legacy flat `items` list is treated as
+    game development so older configs keep working.
+*/}}
+{{ $gamedevItems := $projects.gamedev.items | default $projects.items }}
+{{ $softwareItems := $projects.software.items }}
+{{ $toggleEnabled := $projects.toggle.enable | default true }}
+{{ $default := $projects.toggle.default | default "gamedev" }}
+{{ $categories := slice
+    (dict "key" "gamedev"  "label" ($projects.gamedev.label  | default "Game Development")     "items" $gamedevItems  "empty" ($projects.gamedev.emptyMessage  | default "Projects coming soon!") "hash" ($projects.gamedev.hash  | default "gamedev"))
+    (dict "key" "software" "label" ($projects.software.label | default "Software Engineering") "items" $softwareItems "empty" ($projects.software.emptyMessage | default "Projects coming soon!") "hash" ($projects.software.hash | default "swe"))
+}}
 <section id="projects" class="py-5">
     <div class="container">
-        <h3 class="text-center">{{ .Site.Params.projects.title | default "Projects" }}</h3>
-        <div class="row justify-content-center px-3 px-md-5">
-            {{ range .Site.Params.projects.items }}
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="{{ .title }}">
-                    <div class="card-head">
-                        {{ if .imagelink.enable | default false }}
-                        <a href="{{ .imagelink.link }}">
-                        {{ end }}
-                        <img class="card-img-top" src="{{ .image }}" alt="{{ .title }}">
-                        {{ if .imagelink.enable | default false }}
-                        </a>
-                        {{ end }}
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            {{ range .badges }}
-                            <span class="badge badge-secondary">{{ . }}</span>
-                            {{ end }}
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">{{ .title }}</h5>
-                        <div class="card-text bg-transparent secondary-font">
-                            {{ .content }}
-                        </div>
-                    </div>
-                    {{ if .features.enable | default false }}
-                    <div class="card-footer py-3">Features I worked on:
-                            <div class="pb-2 bg-transparent">
-                                {{ range .features.items }}
-                                <span class="badge badge-secondary">{{ . }}</span>
-                                {{ end }}
-                            </div>
-                        </div>
-                        {{ end }}
-                    {{ if .collaborative | default false }}
-                    <div class="card-footer py-3">Responsibilities:
-                            <div class="pb-2 bg-transparent">
-                                {{ range .responsibilities }}
-                                <span class="badge badge-secondary">{{ . }}</span>
-                                {{ end }}
-                            </div>
-                        </div>
-                        {{ end }}
-                    {{ if or (.links) (.featured) }}
-                    <div class="card-footer py-3">
-                        {{ range .links }}
-                        <span class="m-1 mx-2">
-                            <a href="{{ .url }}" target="_blank">
-                                <i class="{{ .icon }}"></i>
-                            </a>
-                        </span>
-                        {{ end }}
-                        {{ if .featured }}
-                        <span class="float-end">
-                            <a class="btn btn-sm" href="{{ .featured.link }}" target="_blank">
-                                {{ .featured.name }}
-                            </a>
-                        </span>
-                        {{ end }}
-                    </div>
-                    {{ end }}
-                </div>
+        <h3 class="text-center">{{ $projects.title | default "Projects" }}</h3>
+
+        {{ if $toggleEnabled }}
+        <div class="d-flex justify-content-center mt-3">
+            <div class="btn-group project-toggle" role="group" aria-label="Project category">
+                {{ range $categories }}
+                <button type="button"
+                        class="btn{{ if eq .key $default }} active{{ end }}"
+                        data-project-target="{{ .key }}"
+                        data-project-hash="{{ .hash }}"
+                        aria-pressed="{{ if eq .key $default }}true{{ else }}false{{ end }}">
+                    {{ .label }}
+                </button>
+                {{ end }}
             </div>
+        </div>
+        {{ end }}
+
+        {{ range $categories }}
+        {{ $key := .key }}
+        <div class="row justify-content-center px-3 px-md-5{{ if and $toggleEnabled (ne $key $default) }} d-none{{ end }}"
+             data-project-category="{{ $key }}">
+            {{ range .items }}
+            {{ partial "sections/project-card.html" . }}
             {{ end }}
-            {{ range ( where .Site.RegularPages "Type" "projects" ) }}
-            {{ if .Params.showInHome | default false }}
+
+            {{/* Project content pages opted into the home page; `category` front matter picks the tab (default gamedev) */}}
+            {{ $pageCount := 0 }}
+            {{ range ( where $.Site.RegularPages "Type" "projects" ) }}
+            {{ if and (.Params.showInHome | default false) (eq (.Params.category | default "gamedev") $key) }}
+            {{ $pageCount = add $pageCount 1 }}
             <div class="col-lg-4 col-md-6 my-3">
                 <div class="card my-3 h-100" title="{{ .Title }}">
                     <div class="card-head">
@@ -107,7 +86,49 @@
             </div>
             {{ end }}
             {{ end }}
+
+            {{ if and (eq (len (.items | default slice)) 0) (eq $pageCount 0) }}
+            <p class="text-center secondary-font my-4 project-empty">{{ .empty }}</p>
+            {{ end }}
         </div>
+        {{ end }}
     </div>
 </section>
+
+{{ if $toggleEnabled }}
+<script>
+    (function () {
+        var section = document.getElementById("projects");
+        if (!section) return;
+        var buttons = section.querySelectorAll("[data-project-target]");
+        var groups = section.querySelectorAll("[data-project-category]");
+        function activate(btn) {
+            var target = btn.getAttribute("data-project-target");
+            buttons.forEach(function (b) {
+                var on = b === btn;
+                b.classList.toggle("active", on);
+                b.setAttribute("aria-pressed", on ? "true" : "false");
+            });
+            groups.forEach(function (g) {
+                g.classList.toggle("d-none", g.getAttribute("data-project-category") !== target);
+            });
+        }
+
+        // A URL hash matching a category's `hash` param (e.g. /#swe) selects it.
+        function activateFromHash() {
+            var hash = decodeURIComponent(window.location.hash.slice(1)).toLowerCase();
+            if (!hash) return;
+            buttons.forEach(function (b) {
+                if (b.getAttribute("data-project-hash").toLowerCase() === hash) activate(b);
+            });
+        }
+
+        buttons.forEach(function (btn) {
+            btn.addEventListener("click", function () { activate(btn); });
+        });
+        activateFromHash();
+        window.addEventListener("hashchange", activateFromHash);
+    })();
+</script>
+{{ end }}
 {{ end }}
