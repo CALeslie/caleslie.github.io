@@ -42,7 +42,7 @@ params:
     intro: Game Programmer
     title: Camilla Leslie
     content: Software engineer specializing in digital simulation and games.
-    image: /images/camilla3.jpg
+    image: /images/camilla.png
     roundImage: true
     button:
       enable: true
