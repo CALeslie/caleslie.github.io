@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hugo",
+      "runtimeExecutable": "./hugo.exe",
+      "runtimeArgs": ["server", "--port", "1414", "--baseURL", "http://localhost:1414/", "--renderToMemory"],
+      "port": 1414
+    },
+    {
+      "name": "full-build",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "1415", "--directory", "C:/Users/lesli/AppData/Local/Temp/hugo-full"],
+      "port": 1415
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 baseURL: https://caleslie.github.io
 languageCode: en-us
-title: Camilla Leslie - Software Engineer
+title: Camilla Leslie - Software Engineer and Game Developer
 theme: hugo-profile
 
 caches:
@@ -39,9 +39,9 @@ params:
     enable: true
     bottomImage:
       enable: false
-    intro: Game Programmer
+    intro: Software Engineer and Game Developer
     title: Camilla Leslie
-    content: Software engineer specializing in digital simulation and games.
+    content: Software Engineer that's always tinkering and building, I especially love to build games and interactive software. Feel free to have a look around at the things I've built!
     image: /images/camilla.png
     roundImage: true
     button:
@@ -62,151 +62,243 @@ params:
   projects:
     enable: true
     title: Overview
-    items:
-      - title: 666 Malevolence Lane - 2026
-        content: An action-packed minigame focused local multiplayer experience for you and your friends!
-        image: images/mallane2.jpg
-        imagelink: 
-          enable: true
-          link: /projects/666-malevolence-lane
-        badges:
-          - "Unreal Engine 5.6"
-          - "Blueprint"
-          - "Python"
-        collaborative: true
-        responsibilities:
-          - "Technical Direction"
-          - "Gameplay Programming"
-          - "Build Automation"
-          - "Main Game Loop"
-          - "Player AI"
-        links:
-          - icon: fab fa-steam
-            url: https://store.steampowered.com/app/4450260/666_Malevolence_Lane/
-          - icon: fab fa-discord
-            url: https://discord.gg/4UdRc5Supg
-        featured:
-          name: Read more on my involvement!
-          link: /projects/666-malevolence-lane
+    # Toggle between project categories on the home page.
+    # default: which category is shown first (gamedev | software)
+    toggle:
+      enable: true
+      default: gamedev
 
-      - title: "Pizza Wizard: 144X - 2025"
-        content: Arcade style pizza delivery game, utilize spells and upgrades to try and achieve a highscore. Made all models and art assets except title logo by hand.
-        image: images/pizzawizard.png
-        imagelink: 
+    gamedev:
+      label: Game Development
+      hash: gamedev    # yoursite/#gamedev opens this category
+      emptyMessage: Game projects coming soon!
+      items:
+        - title: Logizticaz Antarcticaz - Current
+          content: Explore a vast and unforgiving landscape as a newcomer, steering clear of winter weather and moving goods via hovercraft across the Antarctican continent.
+          image: images/logant.png
+          imagelink: 
+            enable: true
+            link: https://bearlyastudio.com/logizticas-antarcticas/
+          badges:
+            - "Godot 4.7"
+            - "GDScript"
+          collaborative: true
+          responsibilities:
+            - "Technical Direction"
+            - "Gameplay Systems Architecture"
+            - "Driving Physics"
+          featured:
+            name: Find out more about the game here!
+            link: https://bearlyastudio.com/logizticas-antarcticas/
+
+        - title: 666 Malevolence Lane - 2026
+          content: An action-packed minigame focused local multiplayer experience for you and your friends!
+          image: images/mallane2.jpg
+          imagelink: 
+            enable: true
+            link: /projects/666-malevolence-lane
+          badges:
+            - "Unreal Engine 5.6"
+            - "Blueprint"
+            - "Python"
+          collaborative: true
+          responsibilities:
+            - "Technical Direction"
+            - "Gameplay Programming"
+            - "Build Automation"
+            - "Main Game Loop"
+            - "Player AI"
+          links:
+            - icon: fab fa-steam
+              url: https://store.steampowered.com/app/4450260/666_Malevolence_Lane/
+            - icon: fab fa-discord
+              url: https://discord.gg/4UdRc5Supg
+          featured:
+            name: Read more on my involvement!
+            link: /projects/666-malevolence-lane
+
+        - title: "Pizza Wizard: 144X - 2025"
+          content: Arcade style pizza delivery game, utilize spells and upgrades to try and achieve a highscore. Made all models and art assets except title logo by hand.
+          image: images/pizzawizard.png
+          imagelink: 
+            enable: true
+            link: /projects/pizza-wizard-144x/
+          badges:
+            - "Godot"
+            - "GDScript"
+            - "Blender"
+            - "Inkscape"
+          collaborative: true
+          features:
+            enable: false
+            items:
+              - "Dynamic Minimap with Markers"
+              - "Smooth and Responsive UI"
+          responsibilities:
+            - "UI Design & Implementation"
+            - "Modeling"
+            - "Texturing"
+          links:
+            - icon: fab fa-github
+              url: https://github.com/Anamethatworks/PizzaWizard
+            - icon: fab fa-itch-io
+              url: https://cube-number-zero.itch.io/pizza-wizard-144x
+          featured:
+            name: Read more on my involvement!
+            link: /projects/pizza-wizard-144x/
+
+        - title: "Bone Rolla - 2022"
+          content: Roguelike dice game, curate and refine your dice collection as you delve as deep into the dungeon as you can!
+          image: images/bonerolla.png
+          imagelink: 
+            enable: true
+            link: /projects/bone-rolla/
+          badges:
+            - "Unity"
+            - "C#"
+            - "Solo-developed"
+          features:
+            enable: true
+            items:
+              - "Deckbuilding Mechanics"
+              - "Turn-based Combat"
+              - "Random Events "
+          links:
+            - icon: fab fa-itch-io
+              url: https://thecammy.itch.io/bonerolla
+          featured:
+            name: Read more on the development!
+            link: /projects/bone-rolla/
+
+        - title: "Deep Cover - 2022"
+          content: Shawnee University Fall Game Jam entry about making your own camouflage to increase your odds of going undetected. Two person team, won most interesting mechanic and 2nd overall in game jam!
+          image: images/deepcover.png
+          imagelink: 
+            enable: true
+            link: /projects/deep-cover/
+          badges:
+            - "Unity"
+            - "C#"
+            - "Solo-programmed"
+          features:
+            enable: true
+            items:
+              - "Raster Drawing System"
+              - "Image Comparison"
+              - "Stealth Detection & Enemy AI"
+          links:
+            - icon: fab fa-itch-io
+              url: https://thecammy.itch.io/deep-cover
+          featured:
+            name: Read more on the development!
+            link: /projects/deep-cover/
+
+        - title: "RandomItemGen - 2021"
+          content: Small personal prototype that recreates the item structure from ARPG's such as Path of Exile, along with other RPG elements like talent trees and applying item attributes to player stats.
+          image: images/randomitemgen.png
+          imagelink: 
+            enable: true
+            link: /projects/random-item-gen/
+          badges:
+            - "Unity"
+            - "C#"
+            - "Solo-developed"
+          features:
+            enable: true
+            items:
+              - "Random Item Generation"
+              - "Item Attribute System"
+              - "Inventory & Equipment System"
+          links:
+            - icon: fab fa-itch-io
+              url: https://thecammy.itch.io/randomitemgen
+          featured:
+            name: Read more on the development!
+            link: /projects/random-item-gen/
+
+    software:
+      label: Software Engineering
+      hash: swe        # yoursite/#swe opens this category
+      emptyMessage: Software projects coming soon!
+      items:
+      - title: "To-do Tracker - 2026"
+        content: "Full-stack task manager: a FastAPI REST backend and a React frontend, deployed on Cloudflare Workers with a D1 (SQLite) database. It has JWT authentication, per-user data isolation, rate-limited login, and Leaflet map pins with admin moderation."
+        image: images/todo-webapp.png
+        imagelink:
           enable: true
-          link: /projects/pizza-wizard-144x/
+          link: https://github.com/CALeslie/todo-webapp/
         badges:
-          - "Godot"
-          - "GDScript"
-          - "Blender"
-          - "Inkscape"
-        collaborative: true
+          - "Python"
+          - "FastAPI"
+          - "React"
+          - "SQLite"
+          - "Cloudflare Workers"
         features:
-          enable: false
+          enable: true
           items:
-            - "Dynamic Minimap with Markers"
-            - "Smooth and Responsive UI"
-        responsibilities:
-          - "UI Design & Implementation"
-          - "Modeling"
-          - "Texturing"
+            - "REST API Design"
+            - "JWT Authentication"
+            - "Rate Limiting"
+            - "Cloud Deployment"
+        collaborative: false
+        responsibilities: []
         links:
           - icon: fab fa-github
-            url: https://github.com/Anamethatworks/PizzaWizard
-          - icon: fab fa-itch-io
-            url: https://cube-number-zero.itch.io/pizza-wizard-144x
+            url: https://github.com/CALeslie/todo-webapp/
         featured:
-          name: Read more on my involvement!
-          link: /projects/pizza-wizard-144x/
+          name: Read more!
+          link: /projects/todo-webapp/
 
-      - title: "Bone Rolla - 2022"
-        content: Roguelike dice game, curate and refine your dice collection as you delve as deep into the dungeon as you can!
-        image: images/bonerolla.png
-        imagelink: 
+      - title: "Custom Compiler Project - 2026"
+        content: "Compiler for a custom statically typed language that generates native x86-64 Windows executables. It does type checking and control-flow analysis, and passes a custom suite of 205 tests."
+        image: images/compiler-design.png
+        imagelink:
           enable: true
-          link: /projects/bone-rolla/
+          link: https://github.com/CALeslie/compiler-project/
         badges:
-          - "Unity"
           - "C#"
-          - "Solo-developed"
+          - ".NET"
+          - "x86-64 Assembly"
+          - "LLVM"
+          - "Python"
         features:
           enable: true
           items:
-            - "Deckbuilding Mechanics"
-            - "Turn-based Combat"
-            - "Random Events "
+            - "Lexer & Parser"
+            - "Type Checking"
+            - "Control-Flow Analysis"
+            - "Code Generation"
+        collaborative: false
+        responsibilities: []
         links:
-          - icon: fab fa-itch-io
-            url: https://thecammy.itch.io/bonerolla
+          - icon: fab fa-github
+            url: https://github.com/CALeslie/compiler-project/
         featured:
-          name: Read more on the development!
-          link: /projects/bone-rolla/
+          name: Read more!
+          link: /projects/compiler-project/
 
-      - title: "Deep Cover - 2022"
-        content: Shawnee University Fall Game Jam entry about making your own camouflage to increase your odds of going undetected. Two person team, won most interesting mechanic and 2nd overall in game jam!
-        image: images/deepcover.png
-        imagelink: 
+      - title: "Genetic Algorithms - 2026"
+        content: "Genetic algorithm solvers for five optimization problems, including N-Queens, Mastermind and constrained resource assignment. They have swappable crossover, mutation and selection operators, and the results are checked against brute-force optima."
+        image: images/genetic-algorithms.png
+        imagelink:
           enable: true
-          link: /projects/deep-cover/
+          link: https://github.com/CALeslie/genetic-algorithms/
         badges:
-          - "Unity"
-          - "C#"
-          - "Solo-programmed"
+          - "Python"
         features:
           enable: true
           items:
-            - "Raster Drawing System"
-            - "Image Comparison"
-            - "Stealth Detection & Enemy AI"
+            - "Crossover Operators"
+            - "Mutation Strategies"
+            - "Fitness Functions"
+        collaborative: false
+        responsibilities: []
         links:
-          - icon: fab fa-itch-io
-            url: https://thecammy.itch.io/deep-cover
+          - icon: fab fa-github
+            url: https://github.com/CALeslie/genetic-algorithms/
         featured:
-          name: Read more on the development!
-          link: /projects/deep-cover/
-
-      - title: "RandomItemGen - 2021"
-        content: Small personal prototype that recreates the item structure from ARPG's such as Path of Exile, along with other RPG elements like talent trees and applying item attributes to player stats.
-        image: images/randomitemgen.png
-        imagelink: 
-          enable: true
-          link: /projects/random-item-gen/
-        badges:
-          - "Unity"
-          - "C#"
-          - "Solo-developed"
-        features:
-          enable: true
-          items:
-            - "Random Item Generation"
-            - "Item Attribute System"
-            - "Inventory & Equipment System"
-        links:
-          - icon: fab fa-itch-io
-            url: https://thecammy.itch.io/randomitemgen
-        featured:
-          name: Read more on the development!
-          link: /projects/random-item-gen/
-
-      - title: "Duality - 2018"
-        content: "Entry into the Itch.io Weekly Game Jam #76. Puzzle game about solving which things you need to sort out before you die, then utilize your ghost to do what your body couldn't do!"
-        image: images/duality.png
-        badges:
-          - "Unity"
-          - "C#"
-          - "Solo-developed"
-        features:
-          enable: true
-          items:
-            - "Key & Switch Puzzle Mechanics"
-            - "Simple Enemy AI"
-            - "Player Death - Ghost Mechanics"
-        links:
-          - icon: fab fa-itch-io
-            url: https://thecammy.itch.io/duality
-        featured:
-          name: Play it on Itch!
-          link: https://thecammy.itch.io/duality
+          name: Read more!
+          link: /projects/genetic-algorithms/
 
   about:
     enable: true
