@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="UTF-8">
+<head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="ie=edge">
 <meta http-equiv="Accept-CH" content="DPR, Viewport-Width, Width">
@@ -28,20 +28,20 @@
 
 
 
-<meta property="og:url" content="http://localhost:1313/projects/compiler-project/">
-  <meta property="og:site_name" content="Camilla Leslie - Software Engineer and Game Developer">
-  <meta property="og:title" content="Custom Compiler Project">
-  <meta property="og:description" content="Compiler for a small statically typed language that produces native x86-64 Windows executables. Click ‘Read more’ to learn about how it works!">
-  <meta property="og:locale" content="en_us">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="projects">
-    <meta property="article:published_time" content="2026-04-22T00:00:00+08:00">
-    <meta property="article:modified_time" content="2026-04-22T00:00:00+08:00">
+<meta property="og:url" content="https://caleslie.github.io/projects/compiler-project/">
+	<meta property="og:site_name" content="Camilla Leslie - Software Engineer and Game Developer">
+	<meta property="og:title" content="Custom Compiler Project">
+	<meta property="og:description" content="Compiler for a small statically typed language that produces native x86-64 Windows executables. Click ‘Read more’ to learn about how it works!">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="projects">
+		<meta property="article:published_time" content="2026-04-22T00:00:00+08:00">
+		<meta property="article:modified_time" content="2026-04-22T00:00:00+08:00">
 
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Custom Compiler Project">
-  <meta name="twitter:description" content="Compiler for a small statically typed language that produces native x86-64 Windows executables. Click ‘Read more’ to learn about how it works!">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Custom Compiler Project">
+	<meta name="twitter:description" content="Compiler for a small statically typed language that produces native x86-64 Windows executables. Click ‘Read more’ to learn about how it works!">
 
 
 
@@ -356,7 +356,7 @@ func main(): int {
 </code></pre><pre tabindex="0"><code>Compile Error: Function &#39;f&#39; can reach its end without returning a value
 </code></pre><h3 id="code-generation">Code Generation</h3>
 <p>The code generator writes AT&amp;T-syntax x86-64 assembly. Every operand lives in its own 16-byte stack slot, and each function reserves only as many temporary slots as its largest expression needs. Floating-point math uses SSE2 instructions, and function arguments are passed on the stack. Here&rsquo;s the start of the generated code for <code>fib</code>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-asm" data-lang="asm"><span style="display:flex;"><span><span style="color:#75715e">/*  **************  fib ************ */</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-asm" data-lang="asm"><span style="display:flex;"><span><span style="color:#75715e">/*  **************  fib ************ */</span>
 </span></span><span style="display:flex;"><span>lbl0:
 </span></span><span style="display:flex;"><span><span style="color:#75715e">/* function prologue */</span>
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">pushq</span> %rbp
@@ -520,7 +520,7 @@ PASS  variables.src::err_use_of_local_from_other_function
         <div class="col-md-4 text-center">
             
                 <div class="pb-2">
-                    <a href="http://localhost:1313/" title="Camilla Leslie - Software Engineer and Game Developer">
+                    <a href="https://caleslie.github.io/" title="Camilla Leslie - Software Engineer and Game Developer">
                         <img alt="Footer logo" src="/images/Uccello2.svg"
                             height="40px" width="40px">
                     </a>

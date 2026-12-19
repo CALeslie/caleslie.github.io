@@ -3,6 +3,11 @@ languageCode: en-us
 title: Camilla Leslie - Software Engineer and Game Developer
 theme: hugo-profile
 
+# No tag/category listing pages (theme leftovers)
+disableKinds:
+  - taxonomy
+  - term
+
 caches:
   images:
     dir: :cacheDir/images
@@ -66,7 +71,7 @@ params:
     # default: which category is shown first (gamedev | software)
     toggle:
       enable: true
-      default: gamedev
+      default: software
 
     gamedev:
       label: Game Development
@@ -139,8 +144,6 @@ params:
             - "Modeling"
             - "Texturing"
           links:
-            - icon: fab fa-github
-              url: https://github.com/Anamethatworks/PizzaWizard
             - icon: fab fa-itch-io
               url: https://cube-number-zero.itch.io/pizza-wizard-144x
           featured:
@@ -249,12 +252,29 @@ params:
           name: Read more!
           link: /projects/todo-webapp/
 
+      - title: "Game Studio Website - 2026"
+        content: "Static informational site built with Hugo and Bootstrap and served on Cloudflare workers for a game development studio. Uses a custom built Hugo theme to allow easy content curation for non-developers."
+        image: images/bearlyastudiosite.png
+        imagelink:
+          enable: true
+          link: https://bearlyastudio.com/
+        badges:
+          - "HTML+CSS"
+          - "Hugo"
+          - "Bootstrap"
+          - "Cloudflare Workers"
+        collaborative: false
+        responsibilities: []
+        featured:
+          name: Check out the site!
+          link: https://bearlyastudio.com/
+
       - title: "Custom Compiler Project - 2026"
-        content: "Compiler for a custom statically typed language that generates native x86-64 Windows executables. It does type checking and control-flow analysis, and passes a custom suite of 205 tests."
+        content: "Compiler for a custom statically typed language that generates native x86-64 Windows executables. It also features type checking and control-flow analysis. Written for a compiler design course project."
         image: images/compiler-design.png
         imagelink:
           enable: true
-          link: https://github.com/CALeslie/compiler-project/
+          link: /projects/compiler-project/
         badges:
           - "C#"
           - ".NET"
@@ -270,19 +290,16 @@ params:
             - "Code Generation"
         collaborative: false
         responsibilities: []
-        links:
-          - icon: fab fa-github
-            url: https://github.com/CALeslie/compiler-project/
         featured:
           name: Read more!
           link: /projects/compiler-project/
 
       - title: "Genetic Algorithms - 2026"
-        content: "Genetic algorithm solvers for five optimization problems, including N-Queens, Mastermind and constrained resource assignment. They have swappable crossover, mutation and selection operators, and the results are checked against brute-force optima."
+        content: "Genetic algorithm solvers for five optimization problems, including N-Queens, Mastermind and constrained resource assignment. They have swappable crossover, mutation and selection operators. Written as Artificial Intelligence course projects."
         image: images/genetic-algorithms.png
         imagelink:
           enable: true
-          link: https://github.com/CALeslie/genetic-algorithms/
+          link: /projects/genetic-algorithms/
         badges:
           - "Python"
         features:
@@ -293,9 +310,6 @@ params:
             - "Fitness Functions"
         collaborative: false
         responsibilities: []
-        links:
-          - icon: fab fa-github
-            url: https://github.com/CALeslie/genetic-algorithms/
         featured:
           name: Read more!
           link: /projects/genetic-algorithms/
@@ -305,22 +319,20 @@ params:
     title: About
     image: images/Uccello2.svg
     content: |+
-      Game and Software developer based in Southern Ohio. Lifelong computer gamer and tinkerer with a variety of technology related hobbies. Passionate about making memorable games and interactive digital experiences. Let's make something unique together!
+      Software and Game Developer based in Southern Ohio. Lifelong computer gamer and tinkerer with a variety of technology related hobbies. Passionate about making memorable games and interactive digital experiences. Let's make something unique together!
 
     skills:
       enable: true
       title: "Tools and Skills I'm proficient at:"
       items:
-        - Unreal Engine 5
-        - Unity
-        - Godot
-        - C & C++
+        - Backend Development
+        - Frontend Development
+        - UE5, Unity, Godot
+        - C/C++
         - C#
-        - GDScript
         - Python
-        - Inkscape
-        - GIMP
-        - Blender
+        - Vector Graphics
+        - 3D Modeling & Texturing
 
   experience:
     enable: true
@@ -341,7 +353,7 @@ params:
           name: "Shawnee State University"
           url: "https://shawnee.edu"
         date: "2022 - 2026"
-        GPA: "3.62 out of 4.0"
+        GPA: "3.61 out of 4.0"
         content: "Well rounded mix of theory and application in multiple areas of Computer Science including data structures, operating systems, 3D graphics programming, algorithms, and more. Developed several game projects while studying, and spent my senior year as Technical Director for the collaborative capstone project '666 Malevolence Lane'."
 
   contact:

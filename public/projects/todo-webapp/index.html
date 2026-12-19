@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="UTF-8">
+<head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="ie=edge">
 <meta http-equiv="Accept-CH" content="DPR, Viewport-Width, Width">
@@ -28,20 +28,20 @@
 
 
 
-<meta property="og:url" content="http://localhost:1313/projects/todo-webapp/">
-  <meta property="og:site_name" content="Camilla Leslie - Software Engineer and Game Developer">
-  <meta property="og:title" content="To-do Tracker">
-  <meta property="og:description" content="Full-stack to-do app with a FastAPI backend and React frontend, deployed on Cloudflare Workers. Click ‘Read more’ to learn about how it works!">
-  <meta property="og:locale" content="en_us">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="projects">
-    <meta property="article:published_time" content="2026-11-25T00:00:00+08:00">
-    <meta property="article:modified_time" content="2026-11-25T00:00:00+08:00">
+<meta property="og:url" content="https://caleslie.github.io/projects/todo-webapp/">
+	<meta property="og:site_name" content="Camilla Leslie - Software Engineer and Game Developer">
+	<meta property="og:title" content="To-do Tracker">
+	<meta property="og:description" content="Full-stack to-do app with a FastAPI backend and React frontend, deployed on Cloudflare Workers. Click ‘Read more’ to learn about how it works!">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="projects">
+		<meta property="article:published_time" content="2026-11-25T00:00:00+08:00">
+		<meta property="article:modified_time" content="2026-11-25T00:00:00+08:00">
 
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="To-do Tracker">
-  <meta name="twitter:description" content="Full-stack to-do app with a FastAPI backend and React frontend, deployed on Cloudflare Workers. Click ‘Read more’ to learn about how it works!">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="To-do Tracker">
+	<meta name="twitter:description" content="Full-stack to-do app with a FastAPI backend and React frontend, deployed on Cloudflare Workers. Click ‘Read more’ to learn about how it works!">
 
 
 
@@ -329,46 +329,46 @@ To-do Tracker | Camilla Leslie - Software Engineer and Game Developer
 <h2 id="rest-api">REST API</h2>
 <p>The backend is a FastAPI app with endpoints for accounts, to-dos, map pins, notices and admin moderation. Every endpoint returns a status code that says what happened:</p>
 <table>
-  <thead>
-      <tr>
-          <th>Situation</th>
-          <th>Response</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>Created a to-do or account</td>
-          <td><strong>201</strong></td>
-      </tr>
-      <tr>
-          <td>Deleted something, or reordered the list</td>
-          <td><strong>204</strong></td>
-      </tr>
-      <tr>
-          <td>No valid login token</td>
-          <td><strong>401</strong></td>
-      </tr>
-      <tr>
-          <td>Over a per-user limit (100 to-dos, 20 pins, 10 public pins)</td>
-          <td><strong>403</strong></td>
-      </tr>
-      <tr>
-          <td>To-do doesn&rsquo;t exist, or belongs to someone else</td>
-          <td><strong>404</strong></td>
-      </tr>
-      <tr>
-          <td>Username already taken</td>
-          <td><strong>409</strong></td>
-      </tr>
-      <tr>
-          <td>Invalid input, like an empty title or a pin with only a latitude</td>
-          <td><strong>422</strong></td>
-      </tr>
-      <tr>
-          <td>Too many login attempts</td>
-          <td><strong>429</strong></td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Situation</th>
+					<th>Response</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Created a to-do or account</td>
+					<td><strong>201</strong></td>
+			</tr>
+			<tr>
+					<td>Deleted something, or reordered the list</td>
+					<td><strong>204</strong></td>
+			</tr>
+			<tr>
+					<td>No valid login token</td>
+					<td><strong>401</strong></td>
+			</tr>
+			<tr>
+					<td>Over a per-user limit (100 to-dos, 20 pins, 10 public pins)</td>
+					<td><strong>403</strong></td>
+			</tr>
+			<tr>
+					<td>To-do doesn&rsquo;t exist, or belongs to someone else</td>
+					<td><strong>404</strong></td>
+			</tr>
+			<tr>
+					<td>Username already taken</td>
+					<td><strong>409</strong></td>
+			</tr>
+			<tr>
+					<td>Invalid input, like an empty title or a pin with only a latitude</td>
+					<td><strong>422</strong></td>
+			</tr>
+			<tr>
+					<td>Too many login attempts</td>
+					<td><strong>429</strong></td>
+			</tr>
+	</tbody>
 </table>
 <p>Request bodies are validated with SQLModel (Pydantic) models, so invalid input is turned away with details about what was wrong before it reaches the database.</p>
 <h2 id="authentication--security">Authentication &amp; Security</h2>
@@ -527,7 +527,7 @@ To-do Tracker | Camilla Leslie - Software Engineer and Game Developer
         <div class="col-md-4 text-center">
             
                 <div class="pb-2">
-                    <a href="http://localhost:1313/" title="Camilla Leslie - Software Engineer and Game Developer">
+                    <a href="https://caleslie.github.io/" title="Camilla Leslie - Software Engineer and Game Developer">
                         <img alt="Footer logo" src="/images/Uccello2.svg"
                             height="40px" width="40px">
                     </a>
