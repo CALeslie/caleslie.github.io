@@ -1,17 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-	<channel>
-		<title>Bone Rolla on Camilla Leslie - Software Engineer and Game Developer</title>
-		<link>https://caleslie.github.io/projects/bone-rolla/</link>
-		<description>Recent content in Bone Rolla on Camilla Leslie - Software Engineer and Game Developer</description>
-		<generator>Hugo</generator>
-		<language>en-us</language>
-		
-		
-		
-		
-			<lastBuildDate></lastBuildDate>
-		
-			<atom:link href="https://caleslie.github.io/projects/bone-rolla/index.xml" rel="self" type="application/rss+xml" />
-	</channel>
+  <channel>
+    <title>Bone Rolla on Camilla Leslie - Software Engineer and Game Developer</title>
+    <link>https://caleslie.github.io/projects/bone-rolla/</link>
+    <description>Recent content in Bone Rolla on Camilla Leslie - Software Engineer and Game Developer</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate></lastBuildDate>
+    <atom:link href="https://caleslie.github.io/projects/bone-rolla/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
 </rss>

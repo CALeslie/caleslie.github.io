@@ -224,6 +224,32 @@ params:
       hash: swe        # yoursite/#swe opens this category
       emptyMessage: Software projects coming soon!
       items:
+      - title: "UptimeBadge - 2026"
+        content: "Multi-user uptime monitor that publishes live status, uptime and response-time SVG badges for READMEs and websites. Serverless checks run on AWS every 5 minutes, and a Cloudflare Worker serves the dashboard and badges, all engineered to run at $0/month on free tiers."
+        image: images/uptimebadge.png
+        imagelink:
+          enable: true
+          link: https://uptimebadge.com/
+        badges:
+          - "Python"
+          - "TypeScript"
+          - "AWS Lambda"
+          - "DynamoDB"
+          - "Terraform"
+          - "Cloudflare Workers"
+        features:
+          enable: true
+          items:
+            - "Serverless Monitoring"
+            - "SVG Badge Generation"
+            - "Infrastructure as Code"
+            - "Cost Guardrails"
+        collaborative: false
+        responsibilities: []
+        featured:
+          name: Check out the site!
+          link: https://uptimebadge.com/
+
       - title: "To-do Tracker - 2026"
         content: "Full-stack task manager: a FastAPI REST backend and a React frontend, deployed on Cloudflare Workers with a D1 (SQLite) database. It has JWT authentication, per-user data isolation, rate-limited login, and Leaflet map pins with admin moderation."
         image: images/todo-webapp.png
