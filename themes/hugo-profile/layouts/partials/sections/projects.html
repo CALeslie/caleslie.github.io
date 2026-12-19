@@ -10,8 +10,8 @@
 {{ $toggleEnabled := $projects.toggle.enable | default true }}
 {{ $default := $projects.toggle.default | default "gamedev" }}
 {{ $categories := slice
-    (dict "key" "gamedev"  "label" ($projects.gamedev.label  | default "Game Development")     "items" $gamedevItems  "empty" ($projects.gamedev.emptyMessage  | default "Projects coming soon!") "hash" ($projects.gamedev.hash  | default "gamedev"))
     (dict "key" "software" "label" ($projects.software.label | default "Software Engineering") "items" $softwareItems "empty" ($projects.software.emptyMessage | default "Projects coming soon!") "hash" ($projects.software.hash | default "swe"))
+    (dict "key" "gamedev"  "label" ($projects.gamedev.label  | default "Game Development")     "items" $gamedevItems  "empty" ($projects.gamedev.emptyMessage  | default "Projects coming soon!") "hash" ($projects.gamedev.hash  | default "gamedev"))
 }}
 <section id="projects" class="py-5">
     <div class="container">
